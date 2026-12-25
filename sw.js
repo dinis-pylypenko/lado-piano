@@ -1,4 +1,4 @@
-const prefix='lado-'+self.registration.scope+'-',name=prefix+'2';
+const prefix='lado-'+self.registration.scope+'-',name=prefix+'3';
 self.addEventListener('install',e=>e.waitUntil(
  caches.open(name).then(c=>c.addAll(['./','./index.html','./manifest.webmanifest','./192.png','./512.png'])).then(()=>self.skipWaiting())
 ));
