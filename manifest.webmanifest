@@ -1,0 +1,15 @@
+{
+  "name": "Ладо · Урок піаніно",
+  "short_name": "Ладо",
+  "description": "Вчися грати на піаніно на слух і за підказками.",
+  "lang": "uk",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f3fb",
+  "theme_color": "#f4f3fb",
+  "icons": [
+    {"src":"./192.png","type":"image/png","sizes":"192x192"},
+    {"src":"./512.png","type":"image/png","sizes":"512x512"}
+  ]
+}
